@@ -1,0 +1,22 @@
+<div class="page-shell">
+  <header>
+    <h1>代禱信平台</h1>
+    <p>從 Windows Server + SQL Server 讀取 HTML 內容</p>
+  </header>
+
+  <section class="month-selector">
+    <button
+      *ngFor="let month of [1,2,3,4,5,6,7,8,9,10,11,12]"
+      [class.active]="month === selectedMonth"
+      (click)="selectMonth(month)">
+      {{ month }} 月
+    </button>
+  </section>
+
+  <main class="content-card">
+    <p *ngIf="loading">載入中...</p>
+    <p *ngIf="error" class="error">{{ error }}</p>
+
+    <article *ngIf="!loading && !error && prayerLetter" [innerHTML]="safeHtml"></article>
+  </main>
+</div>

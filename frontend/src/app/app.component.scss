@@ -1,0 +1,42 @@
+.page-shell {
+  max-width: 920px;
+  margin: 24px auto;
+  padding: 24px;
+  font-family: "Noto Serif TC", "Microsoft JhengHei", serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.month-selector {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+button {
+  border: 1px solid #cad6e2;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  background: #fff;
+}
+
+button.active {
+  background: #5c7da5;
+  color: #fff;
+}
+
+.content-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.error {
+  color: #c62828;
+}
